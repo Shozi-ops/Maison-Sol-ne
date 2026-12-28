@@ -1,0 +1,6 @@
+{
+  "name": "Maison Solène",
+  "description": "Maison Solène is a luxury haute parfumerie storefront offering small-batch extraits de parfum, interactive scent exploration, custom flacon engraving, shopping bag, and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
